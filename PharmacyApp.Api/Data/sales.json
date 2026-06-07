@@ -1,0 +1,20 @@
+[
+  {
+    "Id": "4a9aac1f-ddf1-4741-9b71-27c55753a1a7",
+    "MedicineId": "22222222-2222-2222-2222-222222222222",
+    "MedicineName": "Amoxicillin 250mg",
+    "QuantitySold": 1,
+    "UnitPrice": 7.99,
+    "TotalPrice": 7.99,
+    "SoldAtUtc": "2026-06-04T14:22:15.903575Z"
+  },
+  {
+    "Id": "acadf773-5271-419c-847d-c3271f12da72",
+    "MedicineId": "33333333-3333-3333-3333-333333333333",
+    "MedicineName": "Ibuprofen 400mg",
+    "QuantitySold": 5,
+    "UnitPrice": 3.25,
+    "TotalPrice": 16.25,
+    "SoldAtUtc": "2026-06-04T16:05:49.2018586Z"
+  }
+]

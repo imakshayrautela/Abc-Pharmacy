@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "11111111-1111-1111-1111-111111111111",
+    "FullName": "Paracetamol 500mg",
+    "Notes": "Take after meals. Max 4 tablets per day.",
+    "ExpiryDate": "2027-03-15",
+    "Quantity": 120,
+    "Price": 2.50,
+    "Brand": "Panadol"
+  },
+  {
+    "Id": "22222222-2222-2222-2222-222222222222",
+    "FullName": "Amoxicillin 250mg",
+    "Notes": "Antibiotic. Complete the full course.",
+    "ExpiryDate": "2026-06-20",
+    "Quantity": 39,
+    "Price": 7.99,
+    "Brand": "Moxatag"
+  },
+  {
+    "Id": "33333333-3333-3333-3333-333333333333",
+    "FullName": "Ibuprofen 400mg",
+    "Notes": "Avoid on an empty stomach.",
+    "ExpiryDate": "2027-11-01",
+    "Quantity": 1,
+    "Price": 3.25,
+    "Brand": "Brufen"
+  },
+  {
+    "Id": "44444444-4444-4444-4444-444444444444",
+    "FullName": "Cetirizine 10mg",
+    "Notes": "Antihistamine for allergies. May cause drowsiness.",
+    "ExpiryDate": "2026-06-25",
+    "Quantity": 8,
+    "Price": 4.10,
+    "Brand": "Zyrtec"
+  },
+  {
+    "Id": "55555555-5555-5555-5555-555555555555",
+    "FullName": "Vitamin C 1000mg",
+    "Notes": "Dietary supplement.",
+    "ExpiryDate": "2028-01-31",
+    "Quantity": 200,
+    "Price": 9.00,
+    "Brand": "Redoxon"
+  }
+]
